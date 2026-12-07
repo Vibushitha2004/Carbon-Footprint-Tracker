@@ -1,0 +1,48 @@
+{
+  "travel": {
+    "car_petrol_km": 0.192,
+    "car_diesel_km": 0.171,
+    "car_electric_km": 0.053,
+    "motorcycle_km": 0.113,
+    "bus_km": 0.089,
+    "train_km": 0.041,
+    "flight_short_km": 0.255,
+    "flight_long_km": 0.195,
+    "bicycle_km": 0.0,
+    "walking_km": 0.0
+  },
+  "energy": {
+    "electricity_kwh": 0.475,
+    "natural_gas_kwh": 0.203,
+    "lpg_kg": 3.01,
+    "heating_oil_liters": 2.96,
+    "coal_kg": 2.86
+  },
+  "food": {
+    "beef_kg": 27.0,
+    "lamb_kg": 24.0,
+    "pork_kg": 7.2,
+    "chicken_kg": 6.9,
+    "fish_kg": 5.1,
+    "cheese_kg": 13.5,
+    "milk_liters": 1.9,
+    "eggs_dozen": 2.5,
+    "rice_kg": 2.7,
+    "vegetables_kg": 0.4,
+    "fruits_kg": 0.5,
+    "bread_kg": 0.7,
+    "pasta_kg": 1.4
+  },
+  "waste": {
+    "general_waste_kg": 0.57,
+    "recycling_kg": 0.02,
+    "compost_kg": 0.01,
+    "plastic_kg": 1.2,
+    "paper_kg": 0.15
+  },
+  "water": {
+    "water_usage_liters": 0.0003,
+    "shower_minutes": 0.35,
+    "bath_count": 2.5
+  }
+}
